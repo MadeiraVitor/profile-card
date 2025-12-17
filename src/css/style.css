@@ -1,0 +1,63 @@
+main {
+    font-family: "Kumbh Sans", sans-serif;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--background-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cartao {
+    width: 350px;
+    height: 400px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.foto {
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.nome {
+    margin-bottom: 30px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.nome span {
+    color: hsl(227, 10%, 46%);
+}
+
+.cidade {
+    color: hsl(227, 10%, 46%);
+    font-size: 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid hsl(227, 10%, 46%);
+    padding-bottom: 40px;
+    font-weight: 400;
+}
+
+.estatisticas {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+
+.estatisticas li {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.estatisticas li strong {
+    font-weight: 700;
+}
+
+.estatisticas li span {
+    color: hsl(227, 10%, 46%);
+    font-weight: 400;
+}

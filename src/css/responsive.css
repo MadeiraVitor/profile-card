@@ -1,0 +1,9 @@
+@media (max-width: 424px) {
+    .cartao {
+        width: 300px;
+    }
+
+    .estatisticas {
+        gap: 40px;
+    }
+}
